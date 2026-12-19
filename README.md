@@ -85,3 +85,10 @@ If DHSVM is configured with this option,
 an additional executable is built, `DHSVM_SNOW`, which operates in
 snow-only mode. 
 
+## License
+
+Copyright Battelle Memorial Institute 2020.
+
+DHSVM is distributed under the terms described in the
+[LICENSE.txt](LICENSE.txt) file, which includes the applicable
+copyright notice, license conditions, and disclaimer.
